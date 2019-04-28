@@ -1,6 +1,6 @@
 Welcome to the Myshell wiki!
 
-instruction: cat, ls
+instruction: cat, ls, mkdir
 
 - myshell 실행방법
 1. 코드를 다운받고 압축파일을 푼다.
